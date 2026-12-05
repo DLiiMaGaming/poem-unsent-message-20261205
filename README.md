@@ -9,7 +9,7 @@ message you never sent, to `/output/entry.txt`.
 node main.ts
 ```
 
-Writes the poem to `/output/entry.txt` (plain UTF-8 text, 638 characters).
+Writes the poem to `/output/entry.txt` (plain UTF-8 text, 646 characters).
 No network, no input files, no extra output.
 
 ## The poem

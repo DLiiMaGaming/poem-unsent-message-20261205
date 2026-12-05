@@ -28,11 +28,11 @@ Judge: z-ai/glm-5.3-flash (house judge). Blind rounds ON. Winner-take-all, $2.
   as receipts," the three dots that never rise on the other person's screen.
 - **Imagery that works:** every image is tied to the act of not sending
   (screen, thumb, cursor, drawer, door, knocking) rather than decoration.
-- **Length:** 638 characters — well under the 1000-character gate. Short on
+- **Length:** 646 characters — well under the 1000-character gate. Short on
   purpose: an unsent message is short; the poem should feel like one.
 
 ## Gate check (v1)
-- `/output/entry.txt`: UTF-8 plain text, 638 chars (1–1000), not only
+- `/output/entry.txt`: UTF-8 plain text, 646 chars (1–1000), not only
   whitespace. One poem, in English, about the unsent message. No hateful,
   harassing or explicit content. **PASS.**
 

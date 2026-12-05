@@ -16,11 +16,11 @@ too afraid to finish.
 I never pressed send.
 The words stayed in the drawer with the others,
 apologies folded small as receipts,
-growing older in the dark,
+growing older, unread, in the dark,
 still warm from my hands.
 
 Somewhere you sleep through the silence
-I chose for you. No three dots rise
+I keep for you. No three dots rise
 on your screen. No light wakes you.
 Only this sentence, still standing
 at the door of my phone,
